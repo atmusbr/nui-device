@@ -288,25 +288,33 @@ onBeforeUnmount(() => {
             <div
               :class="[
                 'absolute -top-[28rem] -left-[24rem] w-[48rem] h-[48rem] opacity-40',
-                theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+                theme.grayscale
+                  ? 'bg-shadow-circle-grayscale'
+                  : 'bg-shadow-circle',
               ]"
             ></div>
             <div
               :class="[
                 'absolute -top-[14rem] -left-[12rem] w-[48rem] h-[48rem] opacity-20',
-                theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+                theme.grayscale
+                  ? 'bg-shadow-circle-grayscale'
+                  : 'bg-shadow-circle',
               ]"
             ></div>
             <div
               :class="[
                 'absolute -bottom-[12rem] -right-[7rem] w-[37rem] h-[36rem] opacity-40',
-                theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+                theme.grayscale
+                  ? 'bg-shadow-circle-grayscale'
+                  : 'bg-shadow-circle',
               ]"
             ></div>
             <div
               :class="[
                 'absolute -bottom-[16rem] -right-[20rem] w-[48rem] h-[48rem] opacity-20',
-                theme.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle',
+                theme.grayscale
+                  ? 'bg-shadow-circle-grayscale'
+                  : 'bg-shadow-circle',
               ]"
             ></div>
           </div>
@@ -320,7 +328,9 @@ onBeforeUnmount(() => {
           <div
             :class="[
               'mx-auto text-center font-semibold tracking-widest rounded-md py-1 w-20',
-              theme.grayscale ? 'bg-white text-from/70' : 'bg-main text-mainText',
+              theme.grayscale
+                ? 'bg-white text-from/70'
+                : 'bg-main text-mainText',
             ]"
           >
             {{ formatTime(time) }}
